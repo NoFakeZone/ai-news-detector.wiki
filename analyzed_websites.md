@@ -66,5 +66,5 @@ https://businessinsider.com.pl/archiwum/2026-03-27
 
 Easy-to-use archive.
 
-## Note
-500 articles per news service
+# Note
+> ℹ️ 500 articles per news service
