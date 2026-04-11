@@ -68,3 +68,6 @@ Easy-to-use archive.
 
 # Note
 > ℹ️ 500 articles per news service
+
+## News scraper
+Use tool: [news-scraper](https://github.com/NoFakeZone/news-scraper) to gather news the list of services provided above.
