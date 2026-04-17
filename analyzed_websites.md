@@ -71,3 +71,6 @@ Easy-to-use archive.
 
 ## News scraper
 Use tool: [news-scraper](https://github.com/NoFakeZone/news-scraper) to gather news the list of services provided above.
+
+## Dataset
+The final set is in [scraped-news.json](https://github.com/NoFakeZone/ai-news-generator/blob/main/scraped_news.json) in [ai-news-generator](https://github.com/NoFakeZone/ai-news-generator/) repo
